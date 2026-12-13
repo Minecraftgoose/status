@@ -4,10 +4,10 @@
     "url": "https://host.goose.cc.cd/",
     "icon": "https://icons.duckduckgo.com/ip3/host.goose.cc.cd.ico",
     "slug": "goose-host",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1484,
@@ -15,17 +15,19 @@
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 1484,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-13": 1
+    }
   },
   {
     "name": "GooseHost托管站点访问",
     "url": "https://page.goose.cc.cd/md/cli",
     "icon": "https://icons.duckduckgo.com/ip3/page.goose.cc.cd.ico",
     "slug": "goose-host",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.90%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1484,
@@ -33,7 +35,9 @@
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 1484,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-13": 1
+    }
   },
   {
     "name": "GooseHost-PHP",
@@ -52,7 +56,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 763,
+      "2026-12-13": 590,
+      "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -121,7 +126,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 763,
+      "2026-12-13": 590,
+      "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -269,18 +275,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/macos.goose.cc.cd.ico",
     "slug": "mac-os",
     "status": "down",
-    "uptime": "31.32%",
+    "uptime": "30.76%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "31.32%",
+    "uptimeYear": "30.76%",
     "time": 467,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 467,
     "dailyMinutesDown": {
-      "2026-12-12": 763,
+      "2026-12-13": 590,
+      "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -334,7 +341,8 @@
     "timeMonth": 0,
     "timeYear": 93,
     "dailyMinutesDown": {
-      "2026-12-12": 763,
+      "2026-12-13": 590,
+      "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
